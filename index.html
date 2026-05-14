@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Oliver — 5-Language Latin Root Etymology Hub. Master TOEFL vocabulary and Romance languages through 200 core Latin roots.">
+  <title>Oliver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══ TOP BAR ═══ -->
+  <header id="top-bar">
+    <button
+      id="hamburger"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      aria-controls="sidebar"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <span id="logo" aria-label="Oliver — Latin Root Hub">Oliver</span>
+
+    <button
+      id="dice-btn"
+      aria-label="Random root roulette"
+      title="Roll a random root (🎲 Roulette)"
+    >🎲</button>
+
+    <button
+      id="lang-toggle"
+      aria-label="Toggle display language between English and Traditional Chinese"
+      aria-pressed="false"
+      title="Toggle language (ZH/EN)"
+    >🌐 ZH/EN</button>
+  </header>
+
+  <section id="prefix-bar" aria-label="Prefix Lab filter">
+    <div id="prefix-chips" role="list" aria-label="Prefix chips"></div>
+    <button id="prefix-clear" aria-label="Clear prefix filter">All Prefixes</button>
+  </section>
+
+  <!-- ═══ DICE BANNER ═══ -->
+  <div id="dice-banner" role="alert" aria-live="polite" hidden>
+    <button id="dice-close" aria-label="Dismiss banner">✕</button>
+    <span id="dice-root"></span>
+    <span id="dice-trivia"></span>
+  </div>
+
+  <!-- ═══ SIDEBAR ═══ -->
+  <nav id="sidebar" aria-label="Department navigation">
+
+    <div class="sidebar-section">
+      <h2 class="sidebar-heading">Core Vocabulary</h2>
+      <ul id="dept-list" role="list">
+
+        <li class="dept-item" data-dept="imperium" role="button" tabindex="0">
+          <span class="dept-emoji">🏛️</span>
+          <span class="dept-name">Imperium</span>
+          <span class="dept-label">Power &amp; Law</span>
+        </li>
+
+        <li class="dept-item has-children" data-dept="scientia" role="button" tabindex="0">
+          <span class="dept-emoji">🩺</span>
+          <span class="dept-name">Scientia</span>
+          <span class="dept-label">Medicine &amp; Science</span>
+          <ul class="subdept-list" role="list">
+            <li class="dept-item subdept-item" data-dept="phonetics" role="button" tabindex="0">
+              <span class="dept-emoji">🔤</span>
+              <span class="dept-name">Phonetics</span>
+              <span class="dept-label">Sound-Shift Mapping</span>
+            </li>
+            <li class="dept-item subdept-item" data-dept="morphology" role="button" tabindex="0">
+              <span class="dept-emoji">📊</span>
+              <span class="dept-name">Morphology</span>
+              <span class="dept-label">Grammar Matrix</span>
+            </li>
+          </ul>
+        </li>
+
+        <li class="dept-item" data-dept="cognitio" role="button" tabindex="0">
+          <span class="dept-emoji">🧠</span>
+          <span class="dept-name">Cognitio</span>
+          <span class="dept-label">Mind &amp; Senses</span>
+        </li>
+
+        <li class="dept-item" data-dept="chronos" role="button" tabindex="0">
+          <span class="dept-emoji">⏳</span>
+          <span class="dept-name">Chronos</span>
+          <span class="dept-label">Time &amp; Space</span>
+        </li>
+
+        <li class="dept-item" data-dept="logos" role="button" tabindex="0">
+          <span class="dept-emoji">🗣️</span>
+          <span class="dept-name">Logos</span>
+          <span class="dept-label">Language &amp; Symbols</span>
+        </li>
+
+        <li class="dept-item" data-dept="fabrica" role="button" tabindex="0">
+          <span class="dept-emoji">🛠️</span>
+          <span class="dept-name">Fabrica</span>
+          <span class="dept-label">Production &amp; Action</span>
+        </li>
+
+        <li class="dept-item" data-dept="aequitas" role="button" tabindex="0">
+          <span class="dept-emoji">⚖️</span>
+          <span class="dept-name">Aequitas</span>
+          <span class="dept-label">Logic &amp; Measure</span>
+        </li>
+
+        <li class="dept-item" data-dept="natura" role="button" tabindex="0">
+          <span class="dept-emoji">🌿</span>
+          <span class="dept-name">Natura</span>
+          <span class="dept-label">Life &amp; Environment</span>
+        </li>
+
+        <li class="dept-item" data-dept="societas" role="button" tabindex="0">
+          <span class="dept-emoji">🤝</span>
+          <span class="dept-name">Societas</span>
+          <span class="dept-label">Emotions &amp; Society</span>
+        </li>
+
+      </ul>
+    </div>
+
+    <!-- Controls: export utilities -->
+    <div class="sidebar-section sidebar-controls">
+      <div class="export-buttons">
+        <button id="export-csv-btn" class="util-btn">⬇ Export to Anki</button>
+        <button id="print-btn"      class="util-btn">🖨 Print Manifesto</button>
+      </div>
+    </div>
+
+  </nav>
+
+  <!-- Sidebar backdrop (mobile tap-to-close) -->
+  <div id="sidebar-overlay" hidden aria-hidden="true"></div>
+
+  <!-- ═══ MAIN CONTENT ═══ -->
+  <main id="main">
+
+    <!-- Active filter indicator -->
+    <div id="filter-indicator" hidden>
+      <span id="filter-label"></span>
+      <button id="filter-clear">✕ Show All</button>
+    </div>
+
+    <!-- Root entries are injected here by app.js -->
+    <div id="root-list" role="list" aria-label="Latin roots"></div>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

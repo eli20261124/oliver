@@ -1,0 +1,2002 @@
+[
+  {
+    "root": "MORT",
+    "etymology": "Latin: mors / mortis - death",
+    "domains": [
+      "medical",
+      "power"
+    ],
+    "trivia": {
+      "en": "MORT frames mortality, risk, and ethical urgency.",
+      "zh_tw": "MORT 串連死亡率、風險與倫理緊迫性。"
+    },
+    "semantic_bridge": {
+      "en": "From physical death, this root extends to risk modeling, public health governance, and existential ethics.",
+      "zh_tw": "此詞根由「死亡」延伸至風險建模、公共衛生治理與存在倫理。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "IM-",
+        "word": "im-mort-1",
+        "concept": {
+          "en": "(IM-) immortality contrast",
+          "zh_tw": "（IM-）不朽對照"
+        }
+      },
+      {
+        "prefix": "POST-",
+        "word": "post-mort-2",
+        "concept": {
+          "en": "(POST-) forensic timeline",
+          "zh_tw": "（POST-）法醫時間軸"
+        }
+      },
+      {
+        "prefix": "MORT-",
+        "word": "mort-mort-3",
+        "concept": {
+          "en": "(MORT-) mortality analytics",
+          "zh_tw": "（MORT-）死亡率分析"
+        }
+      },
+      {
+        "prefix": "PRE-",
+        "word": "pre-mort-4",
+        "concept": {
+          "en": "(PRE-) pre-death condition",
+          "zh_tw": "（PRE-）死亡前狀態"
+        }
+      },
+      {
+        "prefix": "TRANS-",
+        "word": "trans-mort-5",
+        "concept": {
+          "en": "(TRANS-) death transition discourse",
+          "zh_tw": "（TRANS-）死亡轉換論述"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "mortality",
+        "pos": "n.",
+        "meaning": {
+          "en": "state or rate of death",
+          "zh_tw": "EN 分支定義：state or rate of death"
+        }
+      },
+      "es": {
+        "word": "mortalidad",
+        "pos": "n.",
+        "meaning": {
+          "en": "mortality",
+          "zh_tw": "ES 分支定義：mortality"
+        }
+      },
+      "fr": {
+        "word": "mortalite",
+        "pos": "n.",
+        "meaning": {
+          "en": "mortality",
+          "zh_tw": "FR 分支定義：mortality"
+        }
+      },
+      "it": {
+        "word": "mortalita",
+        "pos": "n.",
+        "meaning": {
+          "en": "mortality",
+          "zh_tw": "IT 分支定義：mortality"
+        }
+      },
+      "pt": {
+        "word": "mortalidade",
+        "pos": "n.",
+        "meaning": {
+          "en": "mortality",
+          "zh_tw": "PT 分支定義：mortality"
+        }
+      }
+    }
+  },
+  {
+    "root": "REG / RECT",
+    "etymology": "Latin: regere / rectus - to rule, to straighten",
+    "domains": [
+      "power",
+      "law"
+    ],
+    "trivia": {
+      "en": "REG/RECT maps order, correction, and governance.",
+      "zh_tw": "REG/RECT 對應秩序、修正與治理。"
+    },
+    "semantic_bridge": {
+      "en": "From straightness in space, this root develops legal regulation, institutional hierarchy, and normative correctness.",
+      "zh_tw": "此詞根由空間「筆直」發展為法規治理、制度階序與規範正當性。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "RE-",
+        "word": "re-reg-1",
+        "concept": {
+          "en": "(RE-) iterative rule formation",
+          "zh_tw": "（RE-）反覆規則建構"
+        }
+      },
+      {
+        "prefix": "COR-",
+        "word": "cor-reg-2",
+        "concept": {
+          "en": "(COR-) error correction",
+          "zh_tw": "（COR-）錯誤校正"
+        }
+      },
+      {
+        "prefix": "DI-",
+        "word": "di-reg-3",
+        "concept": {
+          "en": "(DI-) direction and command",
+          "zh_tw": "（DI-）方向與指令"
+        }
+      },
+      {
+        "prefix": "IR-",
+        "word": "ir-reg-4",
+        "concept": {
+          "en": "(IR-) rule deviation",
+          "zh_tw": "（IR-）偏離規範"
+        }
+      },
+      {
+        "prefix": "SUB-",
+        "word": "sub-reg-5",
+        "concept": {
+          "en": "(SUB-) subordinate governance",
+          "zh_tw": "（SUB-）次級治理"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "regulate",
+        "pos": "v.",
+        "meaning": {
+          "en": "control by rule",
+          "zh_tw": "EN 分支定義：control by rule"
+        }
+      },
+      "es": {
+        "word": "regular",
+        "pos": "v./adj.",
+        "meaning": {
+          "en": "to regulate; regular",
+          "zh_tw": "ES 分支定義：to regulate; regular"
+        }
+      },
+      "fr": {
+        "word": "reguler",
+        "pos": "v.",
+        "meaning": {
+          "en": "to regulate",
+          "zh_tw": "FR 分支定義：to regulate"
+        }
+      },
+      "it": {
+        "word": "regolare",
+        "pos": "v./adj.",
+        "meaning": {
+          "en": "to regulate; regular",
+          "zh_tw": "IT 分支定義：to regulate; regular"
+        }
+      },
+      "pt": {
+        "word": "regular",
+        "pos": "v./adj.",
+        "meaning": {
+          "en": "to regulate; regular",
+          "zh_tw": "PT 分支定義：to regulate; regular"
+        }
+      }
+    }
+  },
+  {
+    "root": "TRACT",
+    "etymology": "Latin: trahere / tractus - to pull, draw",
+    "domains": [
+      "production",
+      "action"
+    ],
+    "trivia": {
+      "en": "TRACT explains attraction, extraction, and distraction mechanics.",
+      "zh_tw": "TRACT 說明吸引、抽取與分心機制。"
+    },
+    "semantic_bridge": {
+      "en": "From physical pulling, this root expands to attention control, negotiation force, and resource extraction systems.",
+      "zh_tw": "此詞根由物理牽引延伸至注意力控制、協商拉力與資源抽取系統。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "CON-",
+        "word": "con-tract-1",
+        "concept": {
+          "en": "(CON-) compression and agreement",
+          "zh_tw": "（CON-）壓縮與契約"
+        }
+      },
+      {
+        "prefix": "EX-",
+        "word": "ex-tract-2",
+        "concept": {
+          "en": "(EX-) outward extraction",
+          "zh_tw": "（EX-）向外抽取"
+        }
+      },
+      {
+        "prefix": "AT-",
+        "word": "at-tract-3",
+        "concept": {
+          "en": "(AT-) focus attraction",
+          "zh_tw": "（AT-）焦點吸引"
+        }
+      },
+      {
+        "prefix": "DIS-",
+        "word": "dis-tract-4",
+        "concept": {
+          "en": "(DIS-) attention diversion",
+          "zh_tw": "（DIS-）注意力轉移"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-tract-5",
+        "concept": {
+          "en": "(RE-) withdrawal and rollback",
+          "zh_tw": "（RE-）回收與回撤"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "attract",
+        "pos": "v.",
+        "meaning": {
+          "en": "draw toward",
+          "zh_tw": "EN 分支定義：draw toward"
+        }
+      },
+      "es": {
+        "word": "traccion",
+        "pos": "n.",
+        "meaning": {
+          "en": "traction",
+          "zh_tw": "ES 分支定義：traction"
+        }
+      },
+      "fr": {
+        "word": "traction",
+        "pos": "n.",
+        "meaning": {
+          "en": "traction",
+          "zh_tw": "FR 分支定義：traction"
+        }
+      },
+      "it": {
+        "word": "trazione",
+        "pos": "n.",
+        "meaning": {
+          "en": "traction",
+          "zh_tw": "IT 分支定義：traction"
+        }
+      },
+      "pt": {
+        "word": "tracao",
+        "pos": "n.",
+        "meaning": {
+          "en": "traction",
+          "zh_tw": "PT 分支定義：traction"
+        }
+      }
+    }
+  },
+  {
+    "root": "VID / VIS",
+    "etymology": "Latin: videre / visus - to see",
+    "domains": [
+      "mind",
+      "senses"
+    ],
+    "trivia": {
+      "en": "VID/VIS powers evidence, supervision, and foresight vocabulary.",
+      "zh_tw": "VID/VIS 支撐證據、監督與前瞻詞彙。"
+    },
+    "semantic_bridge": {
+      "en": "From seeing, this root scales into epistemic proof, strategic vision, and interpretive review.",
+      "zh_tw": "此詞根由「看見」擴展至知識證成、策略視野與詮釋性檢視。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "E-",
+        "word": "e-vid-1",
+        "concept": {
+          "en": "(E-) evidence formation",
+          "zh_tw": "（E-）證據形成"
+        }
+      },
+      {
+        "prefix": "PRO-",
+        "word": "pro-vid-2",
+        "concept": {
+          "en": "(PRO-) forward planning",
+          "zh_tw": "（PRO-）前向規劃"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-vid-3",
+        "concept": {
+          "en": "(RE-) iterative review",
+          "zh_tw": "（RE-）反覆審視"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-vid-4",
+        "concept": {
+          "en": "(IN-) visibility negation",
+          "zh_tw": "（IN-）可見性否定"
+        }
+      },
+      {
+        "prefix": "SUPER-",
+        "word": "super-vid-5",
+        "concept": {
+          "en": "(SUPER-) oversight supervision",
+          "zh_tw": "（SUPER-）監督視角"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "vision",
+        "pos": "n.",
+        "meaning": {
+          "en": "faculty of sight; strategic view",
+          "zh_tw": "EN 分支定義：faculty of sight; strategic view"
+        }
+      },
+      "es": {
+        "word": "vision",
+        "pos": "n.",
+        "meaning": {
+          "en": "vision",
+          "zh_tw": "ES 分支定義：vision"
+        }
+      },
+      "fr": {
+        "word": "vision",
+        "pos": "n.",
+        "meaning": {
+          "en": "vision",
+          "zh_tw": "FR 分支定義：vision"
+        }
+      },
+      "it": {
+        "word": "visione",
+        "pos": "n.",
+        "meaning": {
+          "en": "vision",
+          "zh_tw": "IT 分支定義：vision"
+        }
+      },
+      "pt": {
+        "word": "visao",
+        "pos": "n.",
+        "meaning": {
+          "en": "vision",
+          "zh_tw": "PT 分支定義：vision"
+        }
+      }
+    }
+  },
+  {
+    "root": "PORT",
+    "etymology": "Latin: portare - to carry",
+    "domains": [
+      "production",
+      "action"
+    ],
+    "trivia": {
+      "en": "PORT links logistics, movement, and transfer systems.",
+      "zh_tw": "PORT 連結物流、移動與轉運系統。"
+    },
+    "semantic_bridge": {
+      "en": "From carrying objects, this root extends to transport infrastructure, social support, and data portability.",
+      "zh_tw": "此詞根由搬運物件延伸至運輸基礎設施、社會支持與資料可攜性。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "EX-",
+        "word": "ex-port-1",
+        "concept": {
+          "en": "(EX-) outbound transfer",
+          "zh_tw": "（EX-）外向轉運"
+        }
+      },
+      {
+        "prefix": "IM-",
+        "word": "im-port-2",
+        "concept": {
+          "en": "(IM-) inbound transfer",
+          "zh_tw": "（IM-）內向轉運"
+        }
+      },
+      {
+        "prefix": "TRANS-",
+        "word": "trans-port-3",
+        "concept": {
+          "en": "(TRANS-) cross-boundary movement",
+          "zh_tw": "（TRANS-）跨界移動"
+        }
+      },
+      {
+        "prefix": "SUP-",
+        "word": "sup-port-4",
+        "concept": {
+          "en": "(SUP-) supportive carrying",
+          "zh_tw": "（SUP-）支撐承載"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-port-5",
+        "concept": {
+          "en": "(DE-) forced removal",
+          "zh_tw": "（DE-）移出與遷送"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "transport",
+        "pos": "v./n.",
+        "meaning": {
+          "en": "carry across; transit system",
+          "zh_tw": "EN 分支定義：carry across; transit system"
+        }
+      },
+      "es": {
+        "word": "transportar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to transport",
+          "zh_tw": "ES 分支定義：to transport"
+        }
+      },
+      "fr": {
+        "word": "transporter",
+        "pos": "v.",
+        "meaning": {
+          "en": "to transport",
+          "zh_tw": "FR 分支定義：to transport"
+        }
+      },
+      "it": {
+        "word": "trasportare",
+        "pos": "v.",
+        "meaning": {
+          "en": "to transport",
+          "zh_tw": "IT 分支定義：to transport"
+        }
+      },
+      "pt": {
+        "word": "transportar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to transport",
+          "zh_tw": "PT 分支定義：to transport"
+        }
+      }
+    }
+  },
+  {
+    "root": "TEMP",
+    "etymology": "Latin: tempus / temporis - time",
+    "domains": [
+      "time",
+      "space"
+    ],
+    "trivia": {
+      "en": "TEMP organizes chronology, duration, and temporal policy.",
+      "zh_tw": "TEMP 組織年代序列、持續時間與時間政策。"
+    },
+    "semantic_bridge": {
+      "en": "From measurable time, this root develops into scheduling, periodization, and intertemporal reasoning.",
+      "zh_tw": "此詞根由可量測時間發展為排程、時期化與跨期推理。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "CON-",
+        "word": "con-temp-1",
+        "concept": {
+          "en": "(CON-) co-temporal framing",
+          "zh_tw": "（CON-）共時框架"
+        }
+      },
+      {
+        "prefix": "INTER-",
+        "word": "inter-temp-2",
+        "concept": {
+          "en": "(INTER-) cross-period logic",
+          "zh_tw": "（INTER-）跨期邏輯"
+        }
+      },
+      {
+        "prefix": "EX-",
+        "word": "ex-temp-3",
+        "concept": {
+          "en": "(EX-) off-script timing",
+          "zh_tw": "（EX-）脫稿時間性"
+        }
+      },
+      {
+        "prefix": "PRE-",
+        "word": "pre-temp-4",
+        "concept": {
+          "en": "(PRE-) anticipatory timing",
+          "zh_tw": "（PRE-）預先時間安排"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-temp-5",
+        "concept": {
+          "en": "(IN-) atemporal stance",
+          "zh_tw": "（IN-）非時間性立場"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "temporal",
+        "pos": "adj.",
+        "meaning": {
+          "en": "related to time",
+          "zh_tw": "EN 分支定義：related to time"
+        }
+      },
+      "es": {
+        "word": "temporal",
+        "pos": "adj.",
+        "meaning": {
+          "en": "temporal",
+          "zh_tw": "ES 分支定義：temporal"
+        }
+      },
+      "fr": {
+        "word": "temporel",
+        "pos": "adj.",
+        "meaning": {
+          "en": "temporal",
+          "zh_tw": "FR 分支定義：temporal"
+        }
+      },
+      "it": {
+        "word": "temporale",
+        "pos": "adj.",
+        "meaning": {
+          "en": "temporal",
+          "zh_tw": "IT 分支定義：temporal"
+        }
+      },
+      "pt": {
+        "word": "temporal",
+        "pos": "adj.",
+        "meaning": {
+          "en": "temporal",
+          "zh_tw": "PT 分支定義：temporal"
+        }
+      }
+    }
+  },
+  {
+    "root": "SCRIPT / SCRIB",
+    "etymology": "Latin: scribere / scriptus - to write",
+    "domains": [
+      "language",
+      "symbols"
+    ],
+    "trivia": {
+      "en": "SCRIPT/SCRIB structures codification and textual authority.",
+      "zh_tw": "SCRIPT/SCRIB 建構編碼與文本權威。"
+    },
+    "semantic_bridge": {
+      "en": "From writing marks, this root extends to legal inscription, prescription, and transcription pipelines.",
+      "zh_tw": "此詞根由書寫記號延伸至法律刻寫、規範處方與轉錄流程。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "DE-",
+        "word": "de-script-1",
+        "concept": {
+          "en": "(DE-) descriptive encoding",
+          "zh_tw": "（DE-）描述性編碼"
+        }
+      },
+      {
+        "prefix": "PRE-",
+        "word": "pre-script-2",
+        "concept": {
+          "en": "(PRE-) pre-written norm",
+          "zh_tw": "（PRE-）先行規範文本"
+        }
+      },
+      {
+        "prefix": "TRANS-",
+        "word": "trans-script-3",
+        "concept": {
+          "en": "(TRANS-) cross-format writing",
+          "zh_tw": "（TRANS-）跨格式書寫"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-script-4",
+        "concept": {
+          "en": "(IN-) inscribed surface",
+          "zh_tw": "（IN-）刻寫表面"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-script-5",
+        "concept": {
+          "en": "(RE-) iterative rewriting",
+          "zh_tw": "（RE-）反覆改寫"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "script",
+        "pos": "n.",
+        "meaning": {
+          "en": "written text; writing system",
+          "zh_tw": "EN 分支定義：written text; writing system"
+        }
+      },
+      "es": {
+        "word": "escribir",
+        "pos": "v.",
+        "meaning": {
+          "en": "to write",
+          "zh_tw": "ES 分支定義：to write"
+        }
+      },
+      "fr": {
+        "word": "ecrire",
+        "pos": "v.",
+        "meaning": {
+          "en": "to write",
+          "zh_tw": "FR 分支定義：to write"
+        }
+      },
+      "it": {
+        "word": "scrivere",
+        "pos": "v.",
+        "meaning": {
+          "en": "to write",
+          "zh_tw": "IT 分支定義：to write"
+        }
+      },
+      "pt": {
+        "word": "escrever",
+        "pos": "v.",
+        "meaning": {
+          "en": "to write",
+          "zh_tw": "PT 分支定義：to write"
+        }
+      }
+    }
+  },
+  {
+    "root": "AQUA",
+    "etymology": "Latin: aqua - water",
+    "domains": [
+      "life",
+      "environment"
+    ],
+    "trivia": {
+      "en": "AQUA drives environmental and hydraulic vocabulary.",
+      "zh_tw": "AQUA 推動環境與水力詞彙。"
+    },
+    "semantic_bridge": {
+      "en": "From water as substance, this root expands to ecological circulation, purification engineering, and aquatic systems.",
+      "zh_tw": "此詞根由水作為物質延伸至生態循環、淨化工程與水域系統。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "AQUA-",
+        "word": "aqua-aqua-1",
+        "concept": {
+          "en": "(AQUA-) core water substance",
+          "zh_tw": "（AQUA-）核心水體概念"
+        }
+      },
+      {
+        "prefix": "SUB-",
+        "word": "sub-aqua-2",
+        "concept": {
+          "en": "(SUB-) underwater relation",
+          "zh_tw": "（SUB-）水下關係"
+        }
+      },
+      {
+        "prefix": "INTER-",
+        "word": "inter-aqua-3",
+        "concept": {
+          "en": "(INTER-) between-water systems",
+          "zh_tw": "（INTER-）水體之間系統"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-aqua-4",
+        "concept": {
+          "en": "(DE-) water removal",
+          "zh_tw": "（DE-）除水機制"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-aqua-5",
+        "concept": {
+          "en": "(RE-) water restoration",
+          "zh_tw": "（RE-）復水機制"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "aquatic",
+        "pos": "adj.",
+        "meaning": {
+          "en": "related to water",
+          "zh_tw": "EN 分支定義：related to water"
+        }
+      },
+      "es": {
+        "word": "acuatico",
+        "pos": "adj.",
+        "meaning": {
+          "en": "aquatic",
+          "zh_tw": "ES 分支定義：aquatic"
+        }
+      },
+      "fr": {
+        "word": "aquatique",
+        "pos": "adj.",
+        "meaning": {
+          "en": "aquatic",
+          "zh_tw": "FR 分支定義：aquatic"
+        }
+      },
+      "it": {
+        "word": "acquatico",
+        "pos": "adj.",
+        "meaning": {
+          "en": "aquatic",
+          "zh_tw": "IT 分支定義：aquatic"
+        }
+      },
+      "pt": {
+        "word": "aquatico",
+        "pos": "adj.",
+        "meaning": {
+          "en": "aquatic",
+          "zh_tw": "PT 分支定義：aquatic"
+        }
+      }
+    }
+  },
+  {
+    "root": "AMOR / AMAT",
+    "etymology": "Latin: amare / amor - love",
+    "domains": [
+      "emotions",
+      "society"
+    ],
+    "trivia": {
+      "en": "AMOR/AMAT encodes attachment and social affinity.",
+      "zh_tw": "AMOR/AMAT 編碼依附與社會親和。"
+    },
+    "semantic_bridge": {
+      "en": "From personal affection, this root develops into collective bonding, relational trust, and affective identity.",
+      "zh_tw": "此詞根由個人情感發展為群體連結、關係信任與情感認同。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "AM-",
+        "word": "am-amor-1",
+        "concept": {
+          "en": "(AM-) core affection",
+          "zh_tw": "（AM-）核心情愛"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-amor-2",
+        "concept": {
+          "en": "(IN-) entry into attachment",
+          "zh_tw": "（IN-）進入依附"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-amor-3",
+        "concept": {
+          "en": "(RE-) renewed affection",
+          "zh_tw": "（RE-）情感再生"
+        }
+      },
+      {
+        "prefix": "DIS-",
+        "word": "dis-amor-4",
+        "concept": {
+          "en": "(DIS-) detachment vector",
+          "zh_tw": "（DIS-）去依附向量"
+        }
+      },
+      {
+        "prefix": "ANTI-",
+        "word": "anti-amor-5",
+        "concept": {
+          "en": "(ANTI-) oppositional affect",
+          "zh_tw": "（ANTI-）反向情感"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "amorous",
+        "pos": "adj.",
+        "meaning": {
+          "en": "showing romantic affection",
+          "zh_tw": "EN 分支定義：showing romantic affection"
+        }
+      },
+      "es": {
+        "word": "amor",
+        "pos": "n.",
+        "meaning": {
+          "en": "love",
+          "zh_tw": "ES 分支定義：love"
+        }
+      },
+      "fr": {
+        "word": "amour",
+        "pos": "n.",
+        "meaning": {
+          "en": "love",
+          "zh_tw": "FR 分支定義：love"
+        }
+      },
+      "it": {
+        "word": "amore",
+        "pos": "n.",
+        "meaning": {
+          "en": "love",
+          "zh_tw": "IT 分支定義：love"
+        }
+      },
+      "pt": {
+        "word": "amor",
+        "pos": "n.",
+        "meaning": {
+          "en": "love",
+          "zh_tw": "PT 分支定義：love"
+        }
+      }
+    }
+  },
+  {
+    "root": "CRED",
+    "etymology": "Latin: credere - to believe, trust",
+    "domains": [
+      "logic",
+      "measure"
+    ],
+    "trivia": {
+      "en": "CRED underpins credibility and institutional trust terms.",
+      "zh_tw": "CRED 支撐可信度與制度信任詞彙。"
+    },
+    "semantic_bridge": {
+      "en": "From belief, this root expands into accreditation systems, evidence standards, and trust metrics.",
+      "zh_tw": "此詞根由信念擴展至認證系統、證據標準與信任指標。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "CRED-",
+        "word": "cred-cred-1",
+        "concept": {
+          "en": "(CRED-) base trust lexicon",
+          "zh_tw": "（CRED-）基礎信任詞彙"
+        }
+      },
+      {
+        "prefix": "AC-",
+        "word": "ac-cred-2",
+        "concept": {
+          "en": "(AC-) granted trust",
+          "zh_tw": "（AC-）授權信任"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-cred-3",
+        "concept": {
+          "en": "(DE-) trust withdrawal",
+          "zh_tw": "（DE-）信任撤回"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-cred-4",
+        "concept": {
+          "en": "(IN-) belief refusal",
+          "zh_tw": "（IN-）拒信狀態"
+        }
+      },
+      {
+        "prefix": "MIS-",
+        "word": "mis-cred-5",
+        "concept": {
+          "en": "(MIS-) distorted trust",
+          "zh_tw": "（MIS-）失真信任"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "credible",
+        "pos": "adj.",
+        "meaning": {
+          "en": "worthy of belief",
+          "zh_tw": "EN 分支定義：worthy of belief"
+        }
+      },
+      "es": {
+        "word": "creible",
+        "pos": "adj.",
+        "meaning": {
+          "en": "credible",
+          "zh_tw": "ES 分支定義：credible"
+        }
+      },
+      "fr": {
+        "word": "credible",
+        "pos": "adj.",
+        "meaning": {
+          "en": "credible",
+          "zh_tw": "FR 分支定義：credible"
+        }
+      },
+      "it": {
+        "word": "credibile",
+        "pos": "adj.",
+        "meaning": {
+          "en": "credible",
+          "zh_tw": "IT 分支定義：credible"
+        }
+      },
+      "pt": {
+        "word": "credivel",
+        "pos": "adj.",
+        "meaning": {
+          "en": "credible",
+          "zh_tw": "PT 分支定義：credible"
+        }
+      }
+    }
+  },
+  {
+    "root": "DUC / DUCT",
+    "etymology": "Latin: ducere / ductus - to lead",
+    "domains": [
+      "power",
+      "action"
+    ],
+    "trivia": {
+      "en": "DUC/DUCT structures leadership and directional systems.",
+      "zh_tw": "DUC/DUCT 建構領導與導向系統。"
+    },
+    "semantic_bridge": {
+      "en": "From leading movement, this root extends to education, induction logic, and structural guidance.",
+      "zh_tw": "此詞根由帶領行動延伸至教育導引、歸納邏輯與結構導向。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "CON-",
+        "word": "con-duc-1",
+        "concept": {
+          "en": "(CON-) guided convergence",
+          "zh_tw": "（CON-）導引匯聚"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-duc-2",
+        "concept": {
+          "en": "(IN-) inward induction",
+          "zh_tw": "（IN-）內向導入"
+        }
+      },
+      {
+        "prefix": "E-",
+        "word": "e-duc-3",
+        "concept": {
+          "en": "(E-) outward education",
+          "zh_tw": "（E-）外向教導"
+        }
+      },
+      {
+        "prefix": "PRO-",
+        "word": "pro-duc-4",
+        "concept": {
+          "en": "(PRO-) forward production",
+          "zh_tw": "（PRO-）前向生成"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-duc-5",
+        "concept": {
+          "en": "(RE-) reorientation",
+          "zh_tw": "（RE-）再導向"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "conduct",
+        "pos": "v./n.",
+        "meaning": {
+          "en": "to lead; guided behavior",
+          "zh_tw": "EN 分支定義：to lead; guided behavior"
+        }
+      },
+      "es": {
+        "word": "conducir",
+        "pos": "v.",
+        "meaning": {
+          "en": "to lead",
+          "zh_tw": "ES 分支定義：to lead"
+        }
+      },
+      "fr": {
+        "word": "conduire",
+        "pos": "v.",
+        "meaning": {
+          "en": "to lead",
+          "zh_tw": "FR 分支定義：to lead"
+        }
+      },
+      "it": {
+        "word": "condurre",
+        "pos": "v.",
+        "meaning": {
+          "en": "to lead",
+          "zh_tw": "IT 分支定義：to lead"
+        }
+      },
+      "pt": {
+        "word": "conduzir",
+        "pos": "v.",
+        "meaning": {
+          "en": "to lead",
+          "zh_tw": "PT 分支定義：to lead"
+        }
+      }
+    }
+  },
+  {
+    "root": "JECT",
+    "etymology": "Latin: jacere / jectus - to throw",
+    "domains": [
+      "action",
+      "production"
+    ],
+    "trivia": {
+      "en": "JECT models projection, rejection, and injection.",
+      "zh_tw": "JECT 描述投射、拒斥與注入。"
+    },
+    "semantic_bridge": {
+      "en": "From throwing motion, this root scales to conceptual projection, social rejection, and system injection.",
+      "zh_tw": "此詞根由拋擲動作擴展至概念投射、社會拒斥與系統注入。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "PRO-",
+        "word": "pro-ject-1",
+        "concept": {
+          "en": "(PRO-) forward projection",
+          "zh_tw": "（PRO-）向前投射"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-ject-2",
+        "concept": {
+          "en": "(RE-) counter rejection",
+          "zh_tw": "（RE-）反向拒斥"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-ject-3",
+        "concept": {
+          "en": "(IN-) internal injection",
+          "zh_tw": "（IN-）內部注入"
+        }
+      },
+      {
+        "prefix": "E-",
+        "word": "e-ject-4",
+        "concept": {
+          "en": "(E-) outward ejection",
+          "zh_tw": "（E-）向外噴出"
+        }
+      },
+      {
+        "prefix": "OB-",
+        "word": "ob-ject-5",
+        "concept": {
+          "en": "(OB-) oppositional objection",
+          "zh_tw": "（OB-）對立性反對"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "project",
+        "pos": "v./n.",
+        "meaning": {
+          "en": "throw forward; planned undertaking",
+          "zh_tw": "EN 分支定義：throw forward; planned undertaking"
+        }
+      },
+      "es": {
+        "word": "proyectar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to project",
+          "zh_tw": "ES 分支定義：to project"
+        }
+      },
+      "fr": {
+        "word": "projeter",
+        "pos": "v.",
+        "meaning": {
+          "en": "to project",
+          "zh_tw": "FR 分支定義：to project"
+        }
+      },
+      "it": {
+        "word": "proiettare",
+        "pos": "v.",
+        "meaning": {
+          "en": "to project",
+          "zh_tw": "IT 分支定義：to project"
+        }
+      },
+      "pt": {
+        "word": "projetar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to project",
+          "zh_tw": "PT 分支定義：to project"
+        }
+      }
+    }
+  },
+  {
+    "root": "PEL / PULS",
+    "etymology": "Latin: pellere / pulsus - to drive, push",
+    "domains": [
+      "action",
+      "science"
+    ],
+    "trivia": {
+      "en": "PEL/PULS connects propulsion, impulse, and compulsion.",
+      "zh_tw": "PEL/PULS 連結推進、脈衝與強制。"
+    },
+    "semantic_bridge": {
+      "en": "From pushing force, this root broadens into psychological compulsion, mechanical propulsion, and impulse dynamics.",
+      "zh_tw": "此詞根由推力延伸至心理強迫、機械推進與脈衝動態。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "IM-",
+        "word": "im-pel-1",
+        "concept": {
+          "en": "(IM-) inward drive",
+          "zh_tw": "（IM-）內在驅動"
+        }
+      },
+      {
+        "prefix": "EX-",
+        "word": "ex-pel-2",
+        "concept": {
+          "en": "(EX-) expulsive force",
+          "zh_tw": "（EX-）外推力量"
+        }
+      },
+      {
+        "prefix": "COM-",
+        "word": "com-pel-3",
+        "concept": {
+          "en": "(COM-) collective compulsion",
+          "zh_tw": "（COM-）集體強迫"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-pel-4",
+        "concept": {
+          "en": "(RE-) repulsion vector",
+          "zh_tw": "（RE-）斥力向量"
+        }
+      },
+      {
+        "prefix": "PRO-",
+        "word": "pro-pel-5",
+        "concept": {
+          "en": "(PRO-) propulsive motion",
+          "zh_tw": "（PRO-）推進運動"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "impulse",
+        "pos": "n.",
+        "meaning": {
+          "en": "sudden driving force",
+          "zh_tw": "EN 分支定義：sudden driving force"
+        }
+      },
+      "es": {
+        "word": "impulso",
+        "pos": "n.",
+        "meaning": {
+          "en": "impulse",
+          "zh_tw": "ES 分支定義：impulse"
+        }
+      },
+      "fr": {
+        "word": "impulsion",
+        "pos": "n.",
+        "meaning": {
+          "en": "impulse",
+          "zh_tw": "FR 分支定義：impulse"
+        }
+      },
+      "it": {
+        "word": "impulso",
+        "pos": "n.",
+        "meaning": {
+          "en": "impulse",
+          "zh_tw": "IT 分支定義：impulse"
+        }
+      },
+      "pt": {
+        "word": "impulso",
+        "pos": "n.",
+        "meaning": {
+          "en": "impulse",
+          "zh_tw": "PT 分支定義：impulse"
+        }
+      }
+    }
+  },
+  {
+    "root": "FORM",
+    "etymology": "Latin: forma - shape, form",
+    "domains": [
+      "symbols",
+      "production"
+    ],
+    "trivia": {
+      "en": "FORM governs structure, conformity, and transformation.",
+      "zh_tw": "FORM 支配形構、合規與轉形。"
+    },
+    "semantic_bridge": {
+      "en": "From visible shape, this root develops design norms, formation processes, and transformational theory.",
+      "zh_tw": "此詞根由可見形狀發展為設計規範、形成流程與變形理論。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "CON-",
+        "word": "con-form-1",
+        "concept": {
+          "en": "(CON-) standard conformity",
+          "zh_tw": "（CON-）規範一致"
+        }
+      },
+      {
+        "prefix": "TRANS-",
+        "word": "trans-form-2",
+        "concept": {
+          "en": "(TRANS-) shape transformation",
+          "zh_tw": "（TRANS-）形態轉換"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-form-3",
+        "concept": {
+          "en": "(RE-) reformation cycle",
+          "zh_tw": "（RE-）再形成循環"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-form-4",
+        "concept": {
+          "en": "(DE-) deformation analysis",
+          "zh_tw": "（DE-）形變分析"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-form-5",
+        "concept": {
+          "en": "(IN-) informal deviation",
+          "zh_tw": "（IN-）非正式偏離"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "formal",
+        "pos": "adj.",
+        "meaning": {
+          "en": "structured by accepted form",
+          "zh_tw": "EN 分支定義：structured by accepted form"
+        }
+      },
+      "es": {
+        "word": "forma",
+        "pos": "n.",
+        "meaning": {
+          "en": "form",
+          "zh_tw": "ES 分支定義：form"
+        }
+      },
+      "fr": {
+        "word": "forme",
+        "pos": "n.",
+        "meaning": {
+          "en": "form",
+          "zh_tw": "FR 分支定義：form"
+        }
+      },
+      "it": {
+        "word": "forma",
+        "pos": "n.",
+        "meaning": {
+          "en": "form",
+          "zh_tw": "IT 分支定義：form"
+        }
+      },
+      "pt": {
+        "word": "forma",
+        "pos": "n.",
+        "meaning": {
+          "en": "form",
+          "zh_tw": "PT 分支定義：form"
+        }
+      }
+    }
+  },
+  {
+    "root": "GEN",
+    "etymology": "Latin: genus / generare - birth, kind",
+    "domains": [
+      "science",
+      "society"
+    ],
+    "trivia": {
+      "en": "GEN links origin, taxonomy, and generation.",
+      "zh_tw": "GEN 連結起源、分類學與生成。"
+    },
+    "semantic_bridge": {
+      "en": "From birth and kind, this root expands into genetics, social generation, and category formation.",
+      "zh_tw": "此詞根由出生與種類延伸至遺傳學、世代社會與類別形成。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "RE-",
+        "word": "re-gen-1",
+        "concept": {
+          "en": "(RE-) regeneration process",
+          "zh_tw": "（RE-）再生流程"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-gen-2",
+        "concept": {
+          "en": "(DE-) degeneration trend",
+          "zh_tw": "（DE-）退化趨勢"
+        }
+      },
+      {
+        "prefix": "INTER-",
+        "word": "inter-gen-3",
+        "concept": {
+          "en": "(INTER-) intergenerational link",
+          "zh_tw": "（INTER-）跨世代連結"
+        }
+      },
+      {
+        "prefix": "AUTO-",
+        "word": "auto-gen-4",
+        "concept": {
+          "en": "(AUTO-) self-generation",
+          "zh_tw": "（AUTO-）自我生成"
+        }
+      },
+      {
+        "prefix": "CO-",
+        "word": "co-gen-5",
+        "concept": {
+          "en": "(CO-) co-generated output",
+          "zh_tw": "（CO-）共同生成"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "generate",
+        "pos": "v.",
+        "meaning": {
+          "en": "to produce or bring forth",
+          "zh_tw": "EN 分支定義：to produce or bring forth"
+        }
+      },
+      "es": {
+        "word": "generar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to generate",
+          "zh_tw": "ES 分支定義：to generate"
+        }
+      },
+      "fr": {
+        "word": "generer",
+        "pos": "v.",
+        "meaning": {
+          "en": "to generate",
+          "zh_tw": "FR 分支定義：to generate"
+        }
+      },
+      "it": {
+        "word": "generare",
+        "pos": "v.",
+        "meaning": {
+          "en": "to generate",
+          "zh_tw": "IT 分支定義：to generate"
+        }
+      },
+      "pt": {
+        "word": "gerar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to generate",
+          "zh_tw": "PT 分支定義：to generate"
+        }
+      }
+    }
+  },
+  {
+    "root": "FAC / FECT",
+    "etymology": "Latin: facere / factus - to make, do",
+    "domains": [
+      "production",
+      "law"
+    ],
+    "trivia": {
+      "en": "FAC/FECT drives efficacy, manufacture, and legal facticity.",
+      "zh_tw": "FAC/FECT 驅動效能、生產與法律事實性。"
+    },
+    "semantic_bridge": {
+      "en": "From making and doing, this root reaches into effect measurement, institutional action, and factual status.",
+      "zh_tw": "此詞根由製作與行動延伸至效果評估、制度作為與事實地位。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "EF-",
+        "word": "ef-fac-1",
+        "concept": {
+          "en": "(EF-) outcome realization",
+          "zh_tw": "（EF-）結果實現"
+        }
+      },
+      {
+        "prefix": "PER-",
+        "word": "per-fac-2",
+        "concept": {
+          "en": "(PER-) perfect completion",
+          "zh_tw": "（PER-）完善完成"
+        }
+      },
+      {
+        "prefix": "DE-",
+        "word": "de-fac-3",
+        "concept": {
+          "en": "(DE-) defect and deficiency",
+          "zh_tw": "（DE-）缺陷與不足"
+        }
+      },
+      {
+        "prefix": "CO-",
+        "word": "co-fac-4",
+        "concept": {
+          "en": "(CO-) co-fabrication",
+          "zh_tw": "（CO-）共同製造"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-fac-5",
+        "concept": {
+          "en": "(IN-) infective making",
+          "zh_tw": "（IN-）侵入性作用"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "effect",
+        "pos": "n./v.",
+        "meaning": {
+          "en": "result; to bring about",
+          "zh_tw": "EN 分支定義：result; to bring about"
+        }
+      },
+      "es": {
+        "word": "efecto",
+        "pos": "n.",
+        "meaning": {
+          "en": "effect",
+          "zh_tw": "ES 分支定義：effect"
+        }
+      },
+      "fr": {
+        "word": "effet",
+        "pos": "n.",
+        "meaning": {
+          "en": "effect",
+          "zh_tw": "FR 分支定義：effect"
+        }
+      },
+      "it": {
+        "word": "effetto",
+        "pos": "n.",
+        "meaning": {
+          "en": "effect",
+          "zh_tw": "IT 分支定義：effect"
+        }
+      },
+      "pt": {
+        "word": "efeito",
+        "pos": "n.",
+        "meaning": {
+          "en": "effect",
+          "zh_tw": "PT 分支定義：effect"
+        }
+      }
+    }
+  },
+  {
+    "root": "TEND / TENS",
+    "etymology": "Latin: tendere / tensus - to stretch",
+    "domains": [
+      "time",
+      "action"
+    ],
+    "trivia": {
+      "en": "TEND/TENS captures extension, tension, and intent.",
+      "zh_tw": "TEND/TENS 捕捉延展、張力與意向。"
+    },
+    "semantic_bridge": {
+      "en": "From stretching, this root expands into intention, tension control, and temporal extension.",
+      "zh_tw": "此詞根由拉伸延伸至意圖、張力控制與時間延展。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "EX-",
+        "word": "ex-tend-1",
+        "concept": {
+          "en": "(EX-) extension outward",
+          "zh_tw": "（EX-）向外延展"
+        }
+      },
+      {
+        "prefix": "IN-",
+        "word": "in-tend-2",
+        "concept": {
+          "en": "(IN-) intensional focus",
+          "zh_tw": "（IN-）內向意向"
+        }
+      },
+      {
+        "prefix": "AT-",
+        "word": "at-tend-3",
+        "concept": {
+          "en": "(AT-) attention tension",
+          "zh_tw": "（AT-）注意張力"
+        }
+      },
+      {
+        "prefix": "DIS-",
+        "word": "dis-tend-4",
+        "concept": {
+          "en": "(DIS-) distension divergence",
+          "zh_tw": "（DIS-）擴張分歧"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-tend-5",
+        "concept": {
+          "en": "(RE-) retention control",
+          "zh_tw": "（RE-）保持控制"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "tension",
+        "pos": "n.",
+        "meaning": {
+          "en": "state of strain or stress",
+          "zh_tw": "EN 分支定義：state of strain or stress"
+        }
+      },
+      "es": {
+        "word": "tension",
+        "pos": "n.",
+        "meaning": {
+          "en": "tension",
+          "zh_tw": "ES 分支定義：tension"
+        }
+      },
+      "fr": {
+        "word": "tension",
+        "pos": "n.",
+        "meaning": {
+          "en": "tension",
+          "zh_tw": "FR 分支定義：tension"
+        }
+      },
+      "it": {
+        "word": "tensione",
+        "pos": "n.",
+        "meaning": {
+          "en": "tension",
+          "zh_tw": "IT 分支定義：tension"
+        }
+      },
+      "pt": {
+        "word": "tensao",
+        "pos": "n.",
+        "meaning": {
+          "en": "tension",
+          "zh_tw": "PT 分支定義：tension"
+        }
+      }
+    }
+  },
+  {
+    "root": "SPEC",
+    "etymology": "Latin: specere / species - to look, appearance",
+    "domains": [
+      "mind",
+      "symbols"
+    ],
+    "trivia": {
+      "en": "SPEC drives observation, suspicion, and perspective.",
+      "zh_tw": "SPEC 驅動觀察、懷疑與視角。"
+    },
+    "semantic_bridge": {
+      "en": "From looking and appearance, this root broadens into inspection, speculation, and representational form.",
+      "zh_tw": "此詞根由觀看與外觀擴展至檢視、思辨與再現形式。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "IN-",
+        "word": "in-spec-1",
+        "concept": {
+          "en": "(IN-) inward inspection",
+          "zh_tw": "（IN-）內向檢視"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-spec-2",
+        "concept": {
+          "en": "(RE-) retrospective viewing",
+          "zh_tw": "（RE-）回溯觀看"
+        }
+      },
+      {
+        "prefix": "PRO-",
+        "word": "pro-spec-3",
+        "concept": {
+          "en": "(PRO-) prospective outlook",
+          "zh_tw": "（PRO-）前瞻視角"
+        }
+      },
+      {
+        "prefix": "SUS-",
+        "word": "sus-spec-4",
+        "concept": {
+          "en": "(SUS-) suspicion stance",
+          "zh_tw": "（SUS-）懷疑立場"
+        }
+      },
+      {
+        "prefix": "CIR-",
+        "word": "cir-spec-5",
+        "concept": {
+          "en": "(CIR-) circumspective scan",
+          "zh_tw": "（CIR-）環視掃描"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "inspect",
+        "pos": "v.",
+        "meaning": {
+          "en": "examine closely",
+          "zh_tw": "EN 分支定義：examine closely"
+        }
+      },
+      "es": {
+        "word": "inspeccionar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to inspect",
+          "zh_tw": "ES 分支定義：to inspect"
+        }
+      },
+      "fr": {
+        "word": "inspecter",
+        "pos": "v.",
+        "meaning": {
+          "en": "to inspect",
+          "zh_tw": "FR 分支定義：to inspect"
+        }
+      },
+      "it": {
+        "word": "ispezionare",
+        "pos": "v.",
+        "meaning": {
+          "en": "to inspect",
+          "zh_tw": "IT 分支定義：to inspect"
+        }
+      },
+      "pt": {
+        "word": "inspecionar",
+        "pos": "v.",
+        "meaning": {
+          "en": "to inspect",
+          "zh_tw": "PT 分支定義：to inspect"
+        }
+      }
+    }
+  },
+  {
+    "root": "AUD",
+    "etymology": "Latin: audire - to hear",
+    "domains": [
+      "senses",
+      "society"
+    ],
+    "trivia": {
+      "en": "AUD encodes listening, audience, and authority.",
+      "zh_tw": "AUD 編碼聆聽、受眾與權威。"
+    },
+    "semantic_bridge": {
+      "en": "From hearing, this root extends into legal hearings, audience analysis, and auditory cognition.",
+      "zh_tw": "此詞根由聽覺延伸至法律聽證、受眾分析與聽覺認知。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "IN-",
+        "word": "in-aud-1",
+        "concept": {
+          "en": "(IN-) listening intake",
+          "zh_tw": "（IN-）聽入機制"
+        }
+      },
+      {
+        "prefix": "EX-",
+        "word": "ex-aud-2",
+        "concept": {
+          "en": "(EX-) explicit audition",
+          "zh_tw": "（EX-）明示聽辨"
+        }
+      },
+      {
+        "prefix": "RE-",
+        "word": "re-aud-3",
+        "concept": {
+          "en": "(RE-) re-auditing process",
+          "zh_tw": "（RE-）再審聽流程"
+        }
+      },
+      {
+        "prefix": "CO-",
+        "word": "co-aud-4",
+        "concept": {
+          "en": "(CO-) co-audience response",
+          "zh_tw": "（CO-）共聽反應"
+        }
+      },
+      {
+        "prefix": "AUTO-",
+        "word": "auto-aud-5",
+        "concept": {
+          "en": "(AUTO-) self-monitoring hearing",
+          "zh_tw": "（AUTO-）自我監聽"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "auditory",
+        "pos": "adj.",
+        "meaning": {
+          "en": "related to hearing",
+          "zh_tw": "EN 分支定義：related to hearing"
+        }
+      },
+      "es": {
+        "word": "auditorio",
+        "pos": "n.",
+        "meaning": {
+          "en": "auditorium; audience",
+          "zh_tw": "ES 分支定義：auditorium; audience"
+        }
+      },
+      "fr": {
+        "word": "auditoire",
+        "pos": "n.",
+        "meaning": {
+          "en": "audience",
+          "zh_tw": "FR 分支定義：audience"
+        }
+      },
+      "it": {
+        "word": "auditivo",
+        "pos": "adj.",
+        "meaning": {
+          "en": "auditory",
+          "zh_tw": "IT 分支定義：auditory"
+        }
+      },
+      "pt": {
+        "word": "auditorio",
+        "pos": "n.",
+        "meaning": {
+          "en": "audience hall",
+          "zh_tw": "PT 分支定義：audience hall"
+        }
+      }
+    }
+  },
+  {
+    "root": "CURR / CURS",
+    "etymology": "Latin: currere / cursus - to run",
+    "domains": [
+      "action",
+      "time"
+    ],
+    "trivia": {
+      "en": "CURR/CURS frames movement, recurrence, and curriculum.",
+      "zh_tw": "CURR/CURS 建構移動、循環與課程。"
+    },
+    "semantic_bridge": {
+      "en": "From running motion, this root expands into current flow, recurrence cycles, and curricular pathways.",
+      "zh_tw": "此詞根由奔跑動作擴展至流動電流、循環機制與課程路徑。"
+    },
+    "prefix_matrix": [
+      {
+        "prefix": "RE-",
+        "word": "re-curr-1",
+        "concept": {
+          "en": "(RE-) recurrence cycle",
+          "zh_tw": "（RE-）再發循環"
+        }
+      },
+      {
+        "prefix": "CON-",
+        "word": "con-curr-2",
+        "concept": {
+          "en": "(CON-) concurrent motion",
+          "zh_tw": "（CON-）同步運行"
+        }
+      },
+      {
+        "prefix": "DIS-",
+        "word": "dis-curr-3",
+        "concept": {
+          "en": "(DIS-) discursive running",
+          "zh_tw": "（DIS-）離散運動"
+        }
+      },
+      {
+        "prefix": "TRANS-",
+        "word": "trans-curr-4",
+        "concept": {
+          "en": "(TRANS-) cross-current flow",
+          "zh_tw": "（TRANS-）跨流路徑"
+        }
+      },
+      {
+        "prefix": "INTER-",
+        "word": "inter-curr-5",
+        "concept": {
+          "en": "(INTER-) intercourse interaction",
+          "zh_tw": "（INTER-）互動往來"
+        }
+      }
+    ],
+    "branches": {
+      "en": {
+        "word": "current",
+        "pos": "adj./n.",
+        "meaning": {
+          "en": "flowing now; present stream",
+          "zh_tw": "EN 分支定義：flowing now; present stream"
+        }
+      },
+      "es": {
+        "word": "correr",
+        "pos": "v.",
+        "meaning": {
+          "en": "to run",
+          "zh_tw": "ES 分支定義：to run"
+        }
+      },
+      "fr": {
+        "word": "courir",
+        "pos": "v.",
+        "meaning": {
+          "en": "to run",
+          "zh_tw": "FR 分支定義：to run"
+        }
+      },
+      "it": {
+        "word": "correre",
+        "pos": "v.",
+        "meaning": {
+          "en": "to run",
+          "zh_tw": "IT 分支定義：to run"
+        }
+      },
+      "pt": {
+        "word": "correr",
+        "pos": "v.",
+        "meaning": {
+          "en": "to run",
+          "zh_tw": "PT 分支定義：to run"
+        }
+      }
+    }
+  }
+]
