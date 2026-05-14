@@ -1,6 +1,7 @@
-MIT License
+MIT License · MIT 授權
 
 Copyright (c) 2026 Oliver Contributors
+版權所有 © 2026 Oliver Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -9,8 +10,14 @@ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
+特此免費授予任何取得本軟體及相關文件檔案（「軟體」）副本的人，不受限制地處理本軟體
+的權利，包括但不限於使用、複製、修改、合併、發布、散布、再授權及／或銷售本軟體副本
+的權利，並允許被提供本軟體的人員在符合以下條件的情況下這樣做：
+
 The above copyright notice and this permission notice shall be included in all
 copies or substantial portions of the Software.
+
+上述版權聲明及本授權聲明應包含於本軟體的所有副本或重要部分中。
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
@@ -19,3 +26,8 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+本軟體係「依現狀」提供，不附帶任何明示或暗示的保證，包括但不限於對適銷性、特定用途
+適用性及非侵權性的保證。在任何情況下，作者或版權持有人均不對任何索賠、損害或其他責
+任承擔責任，無論是在合約訴訟、侵權行為或其他方面，均源於、出自或與本軟體或本軟體的
+使用或其他交易有關。
